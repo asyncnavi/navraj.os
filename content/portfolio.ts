@@ -27,12 +27,35 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
+  image: { src: string; alt: string };
   github?: string;
   demo?: string;
 };
 
 export const projects: Project[] = [
-  // TODO: add real projects here
+  {
+    title: "Seijaku 静寂",
+    description:
+      "Generative soundscapes for deep work, debugging, reading and creative coding. A Rust engine compiled to WebAssembly makes every sample in your browser. No recordings, no accounts, and it plays offline after one visit.",
+    tags: ["Rust", "WebAssembly", "AudioWorklet", "React", "TypeScript"],
+    image: {
+      src: "/projects/seijaku.jpg",
+      alt: "Seijaku's five modes: Deep Work, Debugging, Reading, Creative Coding and Silence",
+    },
+    github: "https://github.com/asyncnavi/seijaku",
+    demo: "https://seijaku.space",
+  },
+  {
+    title: "Focus Glow",
+    description:
+      "A small Mac app that keeps your current task and its timer in view, in a colorful island around the notch. It also has a daily plan, reminders and a time log. Plain Swift with no dependencies, and everything stays on your Mac.",
+    tags: ["Swift", "SwiftUI", "AppKit", "macOS"],
+    image: {
+      src: "/projects/focus-glow.png",
+      alt: "The Focus Glow island with a running timer, above the task and reminder panels",
+    },
+    github: "https://github.com/asyncnavi/focus-glow",
+  },
 ];
 
 export const nowItems: string[] = [

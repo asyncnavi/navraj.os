@@ -1,23 +1,22 @@
+import Image from "next/image";
 import { projects } from "@/content/portfolio";
 import s from "./apps.module.css";
 
 export default function ProjectsApp() {
   return (
     <div style={{ padding: 24 }}>
-      <div
-        style={{
-          fontFamily: "var(--font-mono), monospace",
-          fontWeight: 700,
-          color: "var(--accent)",
-          marginBottom: 16,
-        }}
-      >
-        Adding soon
-      </div>
       <div className={s.projGrid}>
         {projects.map((p) => (
           <div key={p.title} className={s.projCard}>
-            <div className={s.projShot}>screenshot</div>
+            <div className={s.projShot}>
+              <Image
+                src={p.image.src}
+                alt={p.image.alt}
+                fill
+                sizes="(max-width: 860px) 100vw, 340px"
+                style={{ objectFit: "cover", objectPosition: "top" }}
+              />
+            </div>
             <div className={s.projBody}>
               <div className={s.projTitle}>{p.title}</div>
               <div className={s.projDesc}>{p.description}</div>
@@ -40,7 +39,12 @@ export default function ProjectsApp() {
                   </a>
                 )}
                 {p.demo && (
-                  <a className={s.linkLight} href={p.demo}>
+                  <a
+                    className={s.linkLight}
+                    href={p.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     Live demo ↗
                   </a>
                 )}
