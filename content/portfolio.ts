@@ -33,7 +33,18 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  // TODO: add real projects here
+  {
+    title: "Seijaku 静寂",
+    description:
+      "Generative soundscapes for deep work, debugging, reading and creative coding. A Rust engine compiled to WebAssembly makes every sample in your browser. No recordings, no accounts, and it plays offline after one visit.",
+    tags: ["Rust", "WebAssembly", "AudioWorklet", "React", "TypeScript"],
+    image: {
+      src: "/projects/seijaku.jpg",
+      alt: "Seijaku's five modes: Deep Work, Debugging, Reading, Creative Coding and Silence",
+    },
+    github: "https://github.com/asyncnavi/seijaku",
+    demo: "https://seijaku.space",
+  },
 ];
 
 export const nowItems: string[] = [
