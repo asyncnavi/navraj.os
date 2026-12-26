@@ -47,13 +47,13 @@ content/
 Everything to personalize is in **`content/portfolio.ts`** (search for `// TODO`):
 
 - `profile` — your name, email, GitHub, LinkedIn
-- `projects` — titles, descriptions, tags, real GitHub / demo links
+- `projects` — titles, descriptions, tags, GitHub / demo links, and an image in `public/projects/` (shown at 1200×630, cropped from the top)
 - blog posts — one Markdown file per post in `content/posts/*.md`, with frontmatter keys `title`, `date` (YYYY-MM-DD), and `summary`. The filename is the slug.
 - `resumePdf` — the resume PDF lives at `public/resume.pdf`; replace that file to update it
 
 Placeholder visuals to replace later:
 - About avatar ("your photo" swatch) in `components/apps/AboutApp.tsx`
-- Project screenshots + photo grid (striped swatches) in `ProjectsApp` / `PhotosApp`
+- Photo grid (striped swatches) in `PhotosApp`
 
 ## Responsive
 

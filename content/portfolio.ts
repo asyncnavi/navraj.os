@@ -27,6 +27,7 @@ export type Project = {
   title: string;
   description: string;
   tags: string[];
+  image: { src: string; alt: string };
   github?: string;
   demo?: string;
 };
