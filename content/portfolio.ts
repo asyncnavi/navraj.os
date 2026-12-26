@@ -45,6 +45,17 @@ export const projects: Project[] = [
     github: "https://github.com/asyncnavi/seijaku",
     demo: "https://seijaku.space",
   },
+  {
+    title: "Focus Glow",
+    description:
+      "A small Mac app that keeps your current task and its timer in view, in a colorful island around the notch. It also has a daily plan, reminders and a time log. Plain Swift with no dependencies, and everything stays on your Mac.",
+    tags: ["Swift", "SwiftUI", "AppKit", "macOS"],
+    image: {
+      src: "/projects/focus-glow.png",
+      alt: "The Focus Glow island with a running timer, above the task and reminder panels",
+    },
+    github: "https://github.com/asyncnavi/focus-glow",
+  },
 ];
 
 export const nowItems: string[] = [
